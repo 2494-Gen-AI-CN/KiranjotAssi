@@ -1,0 +1,12 @@
+{
+  "1041": {"customer": "Lena", "items": ["Wool scarf"], "total": 32.00, "paid_with": "card", "status": "Processing", "placed": "2026-12-12"},
+  "1042": {"customer": "Omar", "items": ["Running shoes"], "total": 118.50, "paid_with": "card", "status": "Dispatched", "placed": "2026-12-08", "dispatched": "2026-12-10", "tracking": "CX-55120"},
+  "1043": {"customer": "Priya", "items": ["Desk lamp", "Bulb pack"], "total": 54.00, "paid_with": "card", "status": "Waiting for payment", "placed": "2026-12-11"},
+  "1044": {"customer": "Tomas", "items": ["Phone case"], "total": 19.99, "paid_with": "store credit", "status": "Delivered", "placed": "2026-12-01", "delivered": "2026-12-08"},
+  "1045": {"customer": "Grace", "items": ["Rain jacket"], "total": 89.00, "paid_with": "card", "status": "Delivered", "placed": "2026-11-14", "delivered": "2026-11-20"},
+  "1046": {"customer": "Yusuf", "items": ["Coffee grinder"], "total": 64.25, "paid_with": "card", "status": "Cancelled", "placed": "2026-12-02"},
+  "1047": {"customer": "Mei", "items": ["Board game", "Card game"], "total": 47.80, "paid_with": "card", "status": "Dispatched", "placed": "2026-12-09", "dispatched": "2026-12-11", "tracking": "CX-55307"},
+  "1048": {"customer": "Daniel", "items": ["Headphones"], "total": 129.00, "paid_with": "card", "status": "Returned", "placed": "2026-11-05", "refunded": "2026-11-25"},
+  "1049": {"customer": "Sofia", "items": ["Yoga mat"], "total": 28.40, "paid_with": "store credit", "status": "Delivered", "placed": "2026-12-03", "delivered": "2026-12-09"},
+  "1050": {"customer": "Kwame", "items": ["Backpack"], "total": 72.00, "paid_with": "card", "status": "Processing", "placed": "2026-12-13"}
+}
